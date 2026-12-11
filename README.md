@@ -83,18 +83,6 @@ cmake --build build
 ctest --test-dir build
 ```
 
-Core tests can also be run on supported platforms with:
-
-```sh
-./tests/run.sh
-```
-
-The Manager requires the .NET 8 SDK and Windows App SDK workload on Windows. Publish it with:
-
-```bat
-dotnet publish manager\WinFreezeTraceManager\WinFreezeTraceManager.csproj -c Release -r win-x64 -p:Platform=x64 -o manager-out
-```
-
 Copy the published output next to the recorder in a `Manager` folder.
 
 See `CHANGELOG.md` for release-specific changes. Licensed under 0BSD (see `LICENSE`).
